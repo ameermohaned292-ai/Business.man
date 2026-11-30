@@ -2,7 +2,7 @@
 
 تطبيق Business.man — ملفات الإصدارات (APK) فقط.
 
-- تحميل أحدث إصدار: https://github.com/ameermohaned292-ai/Business.man/releases/latest/download/app-release.apk
-- صفحة الإصدارات: https://github.com/ameermohaned292-ai/Business.man/releases
+- تحميل أحدث إصدار: https://buisness-fffba.web.app/get-apk
+- موقع التطبيق: https://buisness-fffba.web.app
 
 لا يحتوي هذا المستودع على الشيفرة المصدرية.
