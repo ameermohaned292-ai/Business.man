@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>جاري التحميل...</title>
+  <script>
+    // GitHub Pages لا يدعم إعادة كتابة المسارات مثل Firebase/Cloudflare.
+    // أي رابط عميق (/store، /ad/...، /profile/...) يعود 404.html، فنحوّله
+    // إلى index.html مع المسار داخل جزء Hash الذي يقرأه موجّه Flutter على الويب.
+    (function () {
+      var base = '/Business.man/';
+      var path = location.pathname.indexOf(base) === 0
+        ? location.pathname.slice(base.length)
+        : location.pathname.replace(/^\/+/, '');
+      var target = location.hash && location.hash.length > 1
+        ? location.hash
+        : '#/' + path + location.search;
+      location.replace(base + target);
+    })();
+  </script>
+</head>
+<body>
+  <p>جاري تحميل التطبيق...</p>
+</body>
+</html>

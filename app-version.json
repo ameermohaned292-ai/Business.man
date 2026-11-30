@@ -1,0 +1,22 @@
+{
+    "version":  "1.0.8",
+    "build_number":  21,
+    "force_update":  false,
+    "min_supported_version":  "1.0.0",
+    "release_date":  "2026-11-29T11:44:43Z",
+    "release_notes":  "تحسينات عامة وإصلاحات استقرار، وتحديثات في المكالمات الصوتية وواجهة التطبيق.",
+    "download_urls":  {
+                          "android":  "https://github.com/ameermohaned292-ai/Business.man/releases/latest/download/app-release.apk",
+                          "android-arm64":  "https://github.com/ameermohaned292-ai/Business.man/releases/latest/download/app-release.apk",
+                          "android-arm32":  "https://github.com/ameermohaned292-ai/Business.man/releases/latest/download/app-release.apk",
+                          "android-x64":  "https://github.com/ameermohaned292-ai/Business.man/releases/latest/download/app-release.apk",
+                          "ios":  "https://ameermohaned292-ai.github.io/Business.man",
+                          "web":  "https://ameermohaned292-ai.github.io/Business.man",
+                          "windows":  "https://ameermohaned292-ai.github.io/Business.man",
+                          "macos":  "https://ameermohaned292-ai.github.io/Business.man",
+                          "linux":  "https://ameermohaned292-ai.github.io/Business.man"
+                      },
+    "checksums":  {
+                      "android":  "51b2ca7f219942aaef643805262ac115a708e7c095e89e6b509e9782e5cc2494"
+                  }
+}
